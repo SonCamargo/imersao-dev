@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Base de Conhecimento</title> <!-- Título da página -->
+</head>
+<body>
+    <header>
+        <h1><b>Base de Conhecimento</b></h1>
+        <!-- Container para a barra de busca e botão -->
+        <div class="search-container">
+            <input type="search" placeholder="Digite um nome de desenho animado ou filme infantil">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+
+    <!-- Índice de A a Z -->
+    <nav class="az-index">
+        <ul class="az-links">
+            <li><a href="#" onclick="filtrarPorLetra('Todos', event)">Todos</a></li>
+            <!-- Links de A a Z gerados dinamicamente ou manualmente -->
+            <li><a href="#" onclick="filtrarPorLetra('A', event)">A</a></li> <li><a href="#" onclick="filtrarPorLetra('B', event)">B</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('C', event)">C</a></li> <li><a href="#" onclick="filtrarPorLetra('D', event)">D</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('E', event)">E</a></li> <li><a href="#" onclick="filtrarPorLetra('F', event)">F</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('G', event)">G</a></li> <li><a href="#" onclick="filtrarPorLetra('H', event)">H</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('I', event)">I</a></li> <li><a href="#" onclick="filtrarPorLetra('J', event)">J</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('K', event)">K</a></li> <li><a href="#" onclick="filtrarPorLetra('L', event)">L</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('M', event)">M</a></li> <li><a href="#" onclick="filtrarPorLetra('N', event)">N</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('O', event)">O</a></li> <li><a href="#" onclick="filtrarPorLetra('P', event)">P</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('Q', event)">Q</a></li> <li><a href="#" onclick="filtrarPorLetra('R', event)">R</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('S', event)">S</a></li> <li><a href="#" onclick="filtrarPorLetra('T', event)">T</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('U', event)">U</a></li> <li><a href="#" onclick="filtrarPorLetra('V', event)">V</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('W', event)">W</a></li> <li><a href="#" onclick="filtrarPorLetra('X', event)">X</a></li>
+            <li><a href="#" onclick="filtrarPorLetra('Y', event)">Y</a></li> <li><a href="#" onclick="filtrarPorLetra('Z', event)">Z</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card-container">
+        <!-- Exemplo de como os resultados da busca (articles) serão exibidos -->
+        <!-- <article class="card">
+            <h2>Peppa Pig</h2>
+            <p>Peppa Pig é uma série de desenho animado britânica para crianças em idade pré-escolar.</p>
+            <p><strong>Publicado em:</strong> 22 de novembro de 2025.</p>
+            <a href="https://pt.wikipedia.org/wiki/Peppa_Pig" target="_blank">Saiba mais</a>
+        </article>
+
+        <article class="card">
+            <h2>Patrulha Canina</h2>
+            <p>Uma série de ação e aventura estrelada por seis filhotes heróicos.</p>
+            <p><strong>Autor:</strong> Keith Chapman.</p>
+            <a href="https://pt.wikipedia.org/wiki/Patrulha_Canina">Saiba mais</a>
+        </article> -->
+        </section>
+    </main>
+    
+    <!-- Rodapé com a estrutura de classes esperada pelo CSS -->
+    <footer class="footer">
+        <div class="footer-location">
+            Brasil
+        </div>
+        <ul class="footer-links">
+            <li><a href="https://www.alura.com.br/">Alura</a></li>
+            <li><a href="http://www.instagram.com/aelson.camargo.moro">Meu Instagram</a></li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
